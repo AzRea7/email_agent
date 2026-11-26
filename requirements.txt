@@ -1,0 +1,15 @@
+langgraph
+langgraph-checkpoint-sqlite
+langchain
+langchain-ollama
+langchain-openai
+langchain-anthropic
+pydantic
+python-dotenv
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+streamlit
+pandas
+pytest
+langfuse
